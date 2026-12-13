@@ -348,14 +348,15 @@ export default function App() {
         />
         <Lamps dark={theme === "dark"} onToggle={toggleTheme} />
         <div className="hero-intro">
-          <div className="profile-intro"><img className="profile-image" src={profilePhoto} alt="Pyae Sone Thant Kyaw" fetchpriority="high" width="224" height="280" /><p>Computer Science master's student building full-stack web and native Android apps, from intuitive UI and robust REST APIs to automated CI/CD deployment.</p></div>
+          <div className="profile-intro"><img className="profile-image" src={profilePhoto} alt="Pyae Sone Thant Kyaw" fetchpriority="high" width="224" height="280" /><p>Computer Science master's student building full-stack web & native Android apps, from UI and APIs to CI/CD.</p></div>
         </div>
         <h1>Pyae Sone<br /><em>Thant</em> Kyaw</h1>
         <div className="hero-meta">
           <p><span>Role</span>Software Developer</p><p><span>Based in</span>Bangkok, Thailand</p><p><span>Focus</span>Web, Mobile, AI, DevOps</p>
-          <div className="hero-actions"><a className="button primary" href={cvHref} download="PyaeSone_ThantKyaw_CV.pdf">Download CV <ArrowDown size={15} /></a><a className="button secondary" href="#work">Work <ArrowUpRight size={15} /></a></div>
+          <div className="hero-actions"><a className="button primary" href={cvHref} download="PyaeSone_ThantKyaw_CV.pdf">Download CV </a><a className="button secondary" href="#work">Work<ArrowDown size={15} /> </a></div>
         </div>
       </section>
+      {/* <ArrowUpRight size={15} /> */}
 
       <section className="section experience" id="experience">
         <SectionHeading number="01" label="Experience">Shipping <em>complete</em> products, end to end.</SectionHeading>
